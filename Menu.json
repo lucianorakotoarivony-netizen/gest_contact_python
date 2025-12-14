@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "option": "Ajouter un contact : "
+    },
+    {
+        "id": 2,
+        "option": "Modifier le nom d'un contact : "
+    },
+    {
+        "id": 3,
+        "option": "Supprimer un contact : "
+    },
+    {
+        "id": 4,
+        "option": "Afficher tous les contacts : "
+    },
+    {
+        "id": 5,
+        "option": "Effacer tous les contacts"
+    },
+    {
+        "id": 6,
+        "option": "Quitter"
+    }
+]

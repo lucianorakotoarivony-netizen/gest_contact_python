@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: gest_contact
+Version: 0.1.0
+Summary: Gestionnaire de contacts avec PostgreSQL
+Author: KheyroW
+Requires-Python: >=3.8
+Requires-Dist: psycopg2-binary>=2.9.6
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: flake8>=5.0.0; extra == "dev"
+Dynamic: author
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
